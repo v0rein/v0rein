@@ -23,7 +23,7 @@ Kafka (Redpanda) → Spark Structured Streaming → Apache Iceberg → dbt → A
 
 Measured on 137,371 rows: Iceberg compaction cut 87,283 small Parquet files to 2 and 694 snapshots to 1 with no row lost, which took the dbt build from 9m 10s to 11s.
 
-### bps-wilayah — BPS ↔ Kemendagri region-code bridge *(repository publishing shortly)*
+### [bps-wilayah](https://github.com/v0rein/bps-wilayah) — BPS ↔ Kemendagri region-code bridge · [live lookup](https://v0rein.github.io/bps-wilayah/)
 
 Indonesian government data uses two incompatible region-code systems. Joining on them silently returns the wrong place: in Jakarta five city codes are swapped between the two. This maps **92,767** regions across all four levels, down to villages, from BPS's own crosswalk.
 
