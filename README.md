@@ -35,3 +35,7 @@ Building it surfaced three defects in BPS's API, each caught because the pipelin
 ## Tools
 
 Python · SQL · DuckDB · Apache Spark · Kafka · Apache Iceberg · dbt · Airflow · Parquet · GitHub Actions · Docker
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/dionisiusmarcell/) · [dionisius.marcell.pi@gmail.com](mailto:dionisius.marcell.pi@gmail.com)
